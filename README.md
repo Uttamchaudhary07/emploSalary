@@ -1,5 +1,7 @@
 # Employee Salary ML Project
 
+**Live website:** [emplosalary.vercel.app](https://emplosalary.vercel.app/)
+
 This project trains a CatBoost regression model to predict employee salary from historical employee records.
 
 ## Structure
